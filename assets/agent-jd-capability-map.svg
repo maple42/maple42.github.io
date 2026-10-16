@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+  <title id="title">Agent 与 AI Quality Lead 能力证据图谱</title>
+  <desc id="desc">面向 Agent、AI 测试与评测负责人岗位，展示确定性 Agent 编排、RAG 与上下文工程、评测资产、误差归因、质量门禁和平台化技术领导力，并以核心仓库、历史缺陷、增量同步、真机校准和产品入口等已完成证据支撑。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L9 4.5L0 9Z" fill="#1d5fc4"/>
+    </marker>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .page-title { fill: #17243a; font-size: 40px; font-weight: 700; letter-spacing: -1px; }
+      .subtitle { fill: #5a687b; font-size: 17px; }
+      .tech { fill: #1d5fc4; font-size: 10px; font-weight: 700; letter-spacing: .55px; }
+      .section-title { fill: #17243a; font-size: 20px; font-weight: 700; }
+      .section-note { fill: #5a687b; font-size: 12px; }
+      .card-title { fill: #17243a; font-size: 19px; font-weight: 700; }
+      .match { fill: #356da8; font-size: 11px; font-weight: 700; }
+      .bullet { fill: #33445b; font-size: 13px; }
+      .evidence { fill: #164a9a; font-size: 11px; font-weight: 700; }
+      .stage { fill: #17243a; font-size: 11px; font-weight: 700; }
+      .rail-title { fill: #356da8; font-size: 12px; font-weight: 700; letter-spacing: .45px; }
+      .rail-item { fill: #17243a; font-size: 14px; font-weight: 700; }
+      .rail-note { fill: #5a687b; font-size: 11px; }
+      .metric-value { fill: #17243a; font-size: 22px; font-weight: 700; }
+      .metric-label { fill: #5a687b; font-size: 11px; }
+      .flow { fill: none; stroke: #1d5fc4; stroke-width: 1.8; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1050" fill="#edf5ff"/>
+  <g class="sans">
+    <text id="title-text" class="page-title" x="72" y="70">Agent / AI Quality Lead：能力与证据图谱</text>
+    <text class="subtitle" x="72" y="106">从 Agent Harness 到 RAG、评测、误差归因、质量门禁与平台化交付</text>
+    <g transform="translate(1114 48)">
+      <rect width="414" height="46" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.42"/>
+      <rect width="7" height="46" fill="#1d5fc4"/>
+      <text class="mono" x="24" y="29" fill="#17243a" font-size="11">Harness · RAG · Eval · Attribution · Gate · Platform</text>
+    </g>
+    <path d="M72 130H1528" stroke="#17243a" stroke-opacity="0.42"/>
+
+    <!-- Agent quality control plane -->
+    <rect x="72" y="150" width="1156" height="104" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+    <path d="M300 150V254" stroke="#17243a" stroke-opacity="0.18"/>
+    <text class="tech" x="94" y="179">CONTROL PLANE</text>
+    <text class="section-title" x="94" y="207">Agent 质量控制面</text>
+    <text class="section-note" x="94" y="229">把智能决策变成可验证工程闭环</text>
+
+    <g transform="translate(322 174)">
+      <g>
+        <rect width="92" height="56" rx="2" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+        <text class="tech mono" x="46" y="20" text-anchor="middle">01</text>
+        <text class="stage mono" x="46" y="40" text-anchor="middle">Context</text>
+      </g>
+      <path class="flow" d="M92 28H106"/>
+      <g transform="translate(110 0)">
+        <rect width="92" height="56" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.26"/>
+        <text class="tech mono" x="46" y="20" text-anchor="middle">02</text>
+        <text class="stage mono" x="46" y="40" text-anchor="middle">Plan</text>
+      </g>
+      <path class="flow" d="M202 28H216"/>
+      <g transform="translate(220 0)">
+        <rect width="92" height="56" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.26"/>
+        <text class="tech mono" x="46" y="20" text-anchor="middle">03</text>
+        <text class="stage mono" x="46" y="40" text-anchor="middle">Tool Use</text>
+      </g>
+      <path class="flow" d="M312 28H326"/>
+      <g transform="translate(330 0)">
+        <rect width="92" height="56" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.26"/>
+        <text class="tech mono" x="46" y="20" text-anchor="middle">04</text>
+        <text class="stage mono" x="46" y="40" text-anchor="middle">Execute</text>
+      </g>
+      <path class="flow" d="M422 28H436"/>
+      <g transform="translate(440 0)">
+        <rect width="92" height="56" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.26"/>
+        <text class="tech mono" x="46" y="20" text-anchor="middle">05</text>
+        <text class="stage mono" x="46" y="40" text-anchor="middle">Evaluate</text>
+      </g>
+      <path class="flow" d="M532 28H546"/>
+      <g transform="translate(550 0)">
+        <rect width="92" height="56" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.26"/>
+        <text class="tech mono" x="46" y="20" text-anchor="middle">06</text>
+        <text class="stage mono" x="46" y="40" text-anchor="middle">Attribute</text>
+      </g>
+      <path class="flow" d="M642 28H656"/>
+      <g transform="translate(660 0)">
+        <rect width="92" height="56" rx="2" fill="#dcecff" stroke="#1d5fc4" stroke-opacity="0.68"/>
+        <text class="tech mono" x="46" y="20" text-anchor="middle">07</text>
+        <text class="stage mono" x="46" y="40" text-anchor="middle">Gate</text>
+      </g>
+      <path class="flow" d="M752 28H766"/>
+      <g transform="translate(770 0)">
+        <rect width="92" height="56" rx="2" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+        <text class="tech mono" x="46" y="20" text-anchor="middle">08</text>
+        <text class="stage mono" x="46" y="40" text-anchor="middle">Improve</text>
+      </g>
+    </g>
+
+    <!-- Capability cards: row 1 -->
+    <g transform="translate(72 274)">
+      <rect width="374" height="230" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.52"/>
+      <rect width="6" height="230" fill="#1d5fc4"/>
+      <text class="tech mono" x="24" y="27">AGENT / HARNESS</text>
+      <text class="card-title" x="24" y="57">确定性 Agent 编排</text>
+      <text class="match mono" x="24" y="79">JD · Agent execution · tool invocation</text>
+      <path d="M24 92H350" stroke="#1d5fc4" stroke-opacity="0.28"/>
+      <rect x="24" y="109" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="116">Context / Plan Contract：先约束再执行</text>
+      <rect x="24" y="137" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="144">单一工具路径 · 权限与资源边界</text>
+      <rect x="24" y="165" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="172">Checkpoint / Resume · 失败恢复</text>
+      <rect x="24" y="192" width="326" height="26" fill="#ffffff" stroke="#1d5fc4" stroke-opacity="0.28"/>
+      <text class="evidence" x="38" y="210">5 产品域统一入口 · 确定性路由</text>
+    </g>
+
+    <g transform="translate(462 274)">
+      <rect width="374" height="230" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+      <rect width="6" height="230" fill="#1d5fc4" fill-opacity="0.72"/>
+      <text class="tech mono" x="24" y="27">RAG / CONTEXT ENGINEERING</text>
+      <text class="card-title" x="24" y="57">知识与上下文工程</text>
+      <text class="match mono" x="24" y="79">JD · retrieval · groundedness · freshness</text>
+      <path d="M24 92H350" stroke="#17243a" stroke-opacity="0.16"/>
+      <rect x="24" y="109" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="116">文档 · 代码 · 应用截图多源知识</text>
+      <rect x="24" y="137" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="144">Exact / Hybrid 检索 · 三层链接防环</text>
+      <rect x="24" y="165" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="172">规则与历史缺陷在生成前注入</text>
+      <rect x="24" y="192" width="326" height="26" fill="#eef5ff" stroke="#1d5fc4" stroke-opacity="0.24"/>
+      <text class="evidence" x="38" y="210">16,041 缺陷 · 10 分钟增量同步</text>
+    </g>
+
+    <g transform="translate(852 274)">
+      <rect width="376" height="230" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+      <rect width="6" height="230" fill="#1d5fc4" fill-opacity="0.72"/>
+      <text class="tech mono" x="24" y="27">EVALUATION ASSETS</text>
+      <text class="card-title" x="24" y="57">评测资产与回归</text>
+      <text class="match mono" x="24" y="79">JD · benchmark · regression · hard cases</text>
+      <path d="M24 92H352" stroke="#17243a" stroke-opacity="0.16"/>
+      <rect x="24" y="109" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="116">7 需求多模型对照与 union 去重</text>
+      <rect x="24" y="137" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="144">473 条素材完成真机闭环校准</text>
+      <rect x="24" y="165" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="172">评分 · 置信度 · 区间 · 风险标记</text>
+      <rect x="24" y="192" width="328" height="26" fill="#eef5ff" stroke="#1d5fc4" stroke-opacity="0.24"/>
+      <text class="evidence" x="38" y="210">473 真机校准 · 7 需求模型对照</text>
+    </g>
+
+    <!-- Capability cards: row 2 -->
+    <g transform="translate(72 520)">
+      <rect width="374" height="230" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+      <rect width="6" height="230" fill="#1d5fc4" fill-opacity="0.72"/>
+      <text class="tech mono" x="24" y="27">ERROR ATTRIBUTION</text>
+      <text class="card-title" x="24" y="57">误差归因与诊断</text>
+      <text class="match mono" x="24" y="79">JD · hallucination · recall · plan / execute</text>
+      <path d="M24 92H350" stroke="#17243a" stroke-opacity="0.16"/>
+      <rect x="24" y="109" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="116">故障按阶段 / 工具 / 结果分类</text>
+      <rect x="24" y="137" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="144">事件 · 会话 · 分支精确关联</text>
+      <rect x="24" y="165" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="172">失败会话可重放、重算与口径修正</text>
+      <rect x="24" y="192" width="326" height="26" fill="#eef5ff" stroke="#1d5fc4" stroke-opacity="0.24"/>
+      <text class="evidence" x="38" y="210">34 条失败会话重算 · 27 条纠正</text>
+    </g>
+
+    <g transform="translate(462 520)">
+      <rect width="374" height="230" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.52"/>
+      <rect width="6" height="230" fill="#1d5fc4"/>
+      <text class="tech mono" x="24" y="27">QUALITY GATE</text>
+      <text class="card-title" x="24" y="57">质量门禁与人工升级</text>
+      <text class="match mono" x="24" y="79">JD · release admission · Go / No-Go</text>
+      <path d="M24 92H350" stroke="#1d5fc4" stroke-opacity="0.28"/>
+      <rect x="24" y="109" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet mono" x="40" y="116">Score → Confidence → Review Priority</text>
+      <rect x="24" y="137" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="144">高 / 中 / 低置信分层与风险标记</text>
+      <rect x="24" y="165" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="172">低置信进入人工复核；阻断为目标态</text>
+      <rect x="24" y="192" width="326" height="26" fill="#ffffff" stroke="#1d5fc4" stroke-opacity="0.28"/>
+      <text class="evidence" x="38" y="210">466 通过项：426 高 · 38 中 · 2 人工</text>
+    </g>
+
+    <g transform="translate(852 520)">
+      <rect width="376" height="230" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+      <rect width="6" height="230" fill="#1d5fc4" fill-opacity="0.72"/>
+      <text class="tech mono" x="24" y="27">PLATFORM / LEADERSHIP</text>
+      <text class="card-title" x="24" y="57">平台化与技术领导力</text>
+      <text class="match mono" x="24" y="79">JD · platformization · cross-team alignment</text>
+      <path d="M24 92H352" stroke="#17243a" stroke-opacity="0.16"/>
+      <rect x="24" y="109" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="116">统一生命周期事件与幂等账本</text>
+      <rect x="24" y="137" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="144">GitLab 分支校验 · replay / recompute</text>
+      <rect x="24" y="165" width="5" height="5" fill="#1d5fc4"/>
+      <text class="bullet" x="40" y="172">规则 / Skill / CLI 跨团队分发</text>
+      <rect x="24" y="192" width="328" height="26" fill="#eef5ff" stroke="#1d5fc4" stroke-opacity="0.24"/>
+      <text class="evidence" x="38" y="210">104 个核心仓库治理视角</text>
+    </g>
+
+    <!-- Proven scale -->
+    <g transform="translate(72 766)">
+      <rect width="1156" height="124" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+      <text class="tech mono" x="22" y="27">PROVEN SCALE</text>
+      <text class="section-title" x="22" y="54">已落地的规模与结果</text>
+      <path d="M246 20V104" stroke="#17243a" stroke-opacity="0.16"/>
+      <g transform="translate(278 25)">
+        <text class="metric-value" x="0" y="28">104</text>
+        <text class="metric-label" x="0" y="50">核心仓库治理视角</text>
+      </g>
+      <path d="M444 20V104" stroke="#17243a" stroke-opacity="0.12"/>
+      <g transform="translate(476 25)">
+        <text class="metric-value" x="0" y="28">16,041</text>
+        <text class="metric-label" x="0" y="50">历史缺陷生产检索</text>
+      </g>
+      <path d="M674 20V104" stroke="#17243a" stroke-opacity="0.12"/>
+      <g transform="translate(706 25)">
+        <text class="metric-value" x="0" y="28">10 分钟</text>
+        <text class="metric-label" x="0" y="50">知识增量同步</text>
+      </g>
+      <path d="M880 20V104" stroke="#17243a" stroke-opacity="0.12"/>
+      <g transform="translate(912 25)">
+        <text class="metric-value" x="0" y="28">473</text>
+        <text class="metric-label" x="0" y="50">真机素材闭环校准</text>
+      </g>
+      <path d="M1044 20V104" stroke="#17243a" stroke-opacity="0.12"/>
+      <g transform="translate(1076 25)">
+        <text class="metric-value" x="0" y="28">5</text>
+        <text class="metric-label" x="0" y="50">产品域统一入口</text>
+      </g>
+    </g>
+
+    <!-- JD match rail -->
+    <g transform="translate(1248 150)">
+      <rect width="280" height="740" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.42"/>
+      <text class="rail-title mono" x="28" y="34">JD MATCH</text>
+      <text class="section-title" x="28" y="64">面试核心信号</text>
+      <text class="section-note" x="28" y="86">能力 → 机制 → 证据</text>
+      <path d="M42 118V610" stroke="#76a7df" stroke-width="2"/>
+
+      <circle cx="42" cy="142" r="7" fill="#1d5fc4"/>
+      <text class="rail-item" x="68" y="139">Agent / Harness</text>
+      <text class="rail-note" x="68" y="159">受控规划 · 工具调用 · 恢复</text>
+
+      <circle cx="42" cy="244" r="7" fill="#2f73b7"/>
+      <text class="rail-item" x="68" y="241">RAG / Context</text>
+      <text class="rail-note" x="68" y="261">多源知识 · 检索 · Grounding</text>
+
+      <circle cx="42" cy="346" r="7" fill="#1d5fc4"/>
+      <text class="rail-item" x="68" y="343">Eval / Benchmark</text>
+      <text class="rail-note" x="68" y="363">校准 · 回归 · 置信度</text>
+
+      <circle cx="42" cy="448" r="7" fill="#2f73b7"/>
+      <text class="rail-item" x="68" y="445">Attribution / Gate</text>
+      <text class="rail-note" x="68" y="465">误差归因 · 放行 · 人工升级</text>
+
+      <circle cx="42" cy="550" r="7" fill="#1d5fc4"/>
+      <text class="rail-item" x="68" y="547">Platform / Leadership</text>
+      <text class="rail-note" x="68" y="567">标准化 · 规模化 · 跨团队</text>
+
+      <rect x="26" y="640" width="228" height="70" fill="#ffffff" stroke="#1d5fc4" stroke-opacity="0.36"/>
+      <text class="tech mono" x="42" y="663">EVIDENCE RULE</text>
+      <text class="rail-note" x="42" y="685">数字仅使用已完成工作证据</text>
+      <text class="rail-note" x="42" y="701">目标态在图中明确标注边界</text>
+    </g>
+
+    <path d="M72 922H1528" stroke="#17243a" stroke-opacity="0.30"/>
+    <g transform="translate(72 948)">
+      <rect width="5" height="18" fill="#1d5fc4"/>
+      <text class="section-note" x="16" y="14">面向 Agent、AI 测试开发与 Eval Lead 的能力表达；不将规划项包装为完成态</text>
+    </g>
+    <text class="section-note" x="1528" y="962" text-anchor="end">张晨 / AI 技术负责人方向</text>
+  </g>
+</svg>

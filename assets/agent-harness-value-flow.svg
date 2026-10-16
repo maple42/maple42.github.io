@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Harness：从业务语义到可验证执行</title>
+  <desc id="desc">以 feishu-cli、Agent 和 qa-manager 为主链，展示业务触发、上下文组装、计划契约、受控执行、证据判断、写回回读与失败补偿，重点突出 Agent 获得真实上下文、工具边界、状态恢复与证据化完成的核心价值。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L9 4.5L0 9Z" fill="#1d5fc4"/>
+    </marker>
+    <marker id="arrow-muted" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L9 4.5L0 9Z" fill="#6f839b"/>
+    </marker>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .title { fill: #17243a; font-size: 40px; font-weight: 700; letter-spacing: -1px; }
+      .subtitle { fill: #5a687b; font-size: 17px; }
+      .layer-num { fill: #1d5fc4; font-size: 12px; font-weight: 700; }
+      .layer-title { fill: #17243a; font-size: 21px; font-weight: 700; }
+      .layer-note { fill: #5a687b; font-size: 12px; }
+      .node-title { fill: #17243a; font-size: 15px; font-weight: 650; }
+      .node-note { fill: #5a687b; font-size: 11px; }
+      .tech { fill: #1d5fc4; font-size: 10px; font-weight: 700; letter-spacing: .35px; }
+      .rail-title { fill: #356da8; font-size: 13px; font-weight: 700; }
+      .rail-item { fill: #17243a; font-size: 13px; font-weight: 650; }
+      .rail-note { fill: #5a687b; font-size: 11px; }
+      .primary { fill: none; stroke: #1d5fc4; stroke-width: 2; marker-end: url(#arrow); }
+      .passive { fill: none; stroke: #6f839b; stroke-width: 1.7; stroke-dasharray: 6 5; marker-end: url(#arrow-muted); }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1050" fill="#edf5ff"/>
+  <g class="sans">
+    <text class="title" x="72" y="70">Agent Harness：从业务语义到可验证执行</text>
+    <text class="subtitle" x="72" y="106">feishu-cli 组装上下文与交付边界 · Agent 规划 · qa-manager 受控编排 · 证据化完成</text>
+    <g transform="translate(1158 48)">
+      <rect width="370" height="46" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.42"/>
+      <rect width="7" height="46" fill="#1d5fc4"/>
+      <text class="mono" x="24" y="29" fill="#17243a" font-size="11">AGENT FOCUS · Context · Plan · Execute · Evidence</text>
+    </g>
+    <path d="M72 130H1528" stroke="#17243a" stroke-opacity="0.42"/>
+
+    <!-- 第 1 层：业务触发与上下文 -->
+    <rect x="72" y="150" width="1168" height="130" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+    <path d="M300 150V280" stroke="#17243a" stroke-opacity="0.18"/>
+    <text class="layer-num" x="94" y="180">第 1 层</text>
+    <text class="layer-title" x="94" y="208">业务触发与上下文</text>
+    <text class="layer-note" x="94" y="232">让 Agent 获得真实业务语义</text>
+
+    <g transform="translate(322 173)">
+      <rect width="246" height="82" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.28"/>
+      <text class="tech" x="18" y="23">BUSINESS TRIGGER</text>
+      <text class="node-title" x="18" y="47">需求 · PRD · MR · Webhook</text>
+      <text class="node-note" x="18" y="66">用户意图 · 项目身份 · 自动化事件</text>
+    </g>
+    <path class="primary" d="M568 214H586"/>
+    <g transform="translate(598 173)">
+      <rect width="280" height="82" rx="2" fill="#dcecff" stroke="#1d5fc4" stroke-opacity="0.68"/>
+      <text class="tech mono" x="18" y="23">feishu-cli analyze</text>
+      <text class="node-title" x="18" y="47">业务语义组装</text>
+      <text class="node-note" x="18" y="66">需求 · PRD · MR · 字段 · 关联关系</text>
+    </g>
+    <path class="primary" d="M878 214H896"/>
+    <g transform="translate(908 173)">
+      <rect width="300" height="82" rx="2" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+      <text class="tech mono" x="18" y="23">CONTEXT CONTRACT</text>
+      <text class="node-title" x="18" y="47">结构化 Context</text>
+      <text class="node-note" x="18" y="66">事实 / 假设分离 · 权限边界 · 成功标准</text>
+    </g>
+
+    <!-- 第 2 层：Agent 决策与计划 -->
+    <rect x="72" y="294" width="1168" height="130" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.46"/>
+    <path d="M300 294V424" stroke="#1d5fc4" stroke-opacity="0.24"/>
+    <text class="layer-num" x="94" y="324">第 2 层</text>
+    <text class="layer-title" x="94" y="352">Agent 决策与计划</text>
+    <text class="layer-note" x="94" y="376">先形成计划契约，再选择工具</text>
+
+    <g transform="translate(322 317)">
+      <rect width="246" height="82" rx="2" fill="#ffffff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+      <text class="tech mono" x="18" y="23">AGENT / LLM</text>
+      <text class="node-title" x="18" y="47">判断 · 规划 · 生成</text>
+      <text class="node-note" x="18" y="66">目标拆解 · 依赖识别 · 风险判断</text>
+    </g>
+    <path class="primary" d="M568 358H586"/>
+    <g transform="translate(598 317)">
+      <rect width="310" height="82" rx="2" fill="#dcecff" stroke="#1d5fc4" stroke-opacity="0.68"/>
+      <text class="tech mono" x="18" y="23">PLAN CONTRACT</text>
+      <text class="node-title" x="18" y="47">任务路径与验收条件</text>
+      <text class="node-note" x="18" y="66">工具 · 顺序 · 前置条件 · 失败出口</text>
+    </g>
+    <path class="primary" d="M908 358H926"/>
+    <g transform="translate(938 317)">
+      <rect width="270" height="82" rx="2" fill="#ffffff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+      <text class="tech mono" x="18" y="23">qa-manager route</text>
+      <text class="node-title" x="18" y="47">确定性工具路由</text>
+      <text class="node-note" x="18" y="66">单一入口 · 能力所有权不下沉</text>
+    </g>
+
+    <!-- 第 3 层：受控编排与真实执行 -->
+    <rect x="72" y="438" width="1168" height="154" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+    <path d="M300 438V592" stroke="#17243a" stroke-opacity="0.18"/>
+    <text class="layer-num" x="94" y="468">第 3 层</text>
+    <text class="layer-title" x="94" y="496">受控编排与执行</text>
+    <text class="layer-note" x="94" y="520">资源、权限与副作用保持边界</text>
+
+    <g transform="translate(322 461)">
+      <rect width="246" height="104" rx="2" fill="#dcecff" stroke="#1d5fc4" stroke-opacity="0.68"/>
+      <text class="tech mono" x="18" y="23">qa-manager</text>
+      <text class="node-title" x="18" y="47">跨域执行编排</text>
+      <text class="node-note" x="18" y="67">健康检查 · 安全排序 · 状态归一</text>
+      <text class="node-note" x="18" y="84">阻断与失败分离 · 恢复入口明确</text>
+    </g>
+    <path class="primary" d="M568 513H586"/>
+    <g transform="translate(598 461)">
+      <rect width="294" height="104" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.28"/>
+      <text class="tech" x="18" y="23">RESOURCE BOUNDARY</text>
+      <text class="node-title" x="18" y="47">包 · 设备 · 账号 · OCR/CV</text>
+      <text class="node-note" x="18" y="67">租约 · 心跳 · 凭证隔离 · 环境校验</text>
+      <text class="node-note" x="18" y="84">各领域模块保留实现所有权</text>
+    </g>
+    <path class="primary" d="M892 513H910"/>
+    <g transform="translate(922 461)">
+      <rect width="286" height="104" rx="2" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+      <text class="tech" x="18" y="23">DOMAIN RUNNERS</text>
+      <text class="node-title" x="18" y="47">真实业务执行</text>
+      <text class="node-note" x="18" y="67">Litmatch · Cuddmi · Mochi · NIMI</text>
+      <text class="node-note" x="18" y="84">稳定锚点 · 断言 · 多设备协同</text>
+    </g>
+
+    <!-- 第 4 层：证据与质量判断 -->
+    <rect x="72" y="606" width="1168" height="144" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.46"/>
+    <path d="M300 606V750" stroke="#1d5fc4" stroke-opacity="0.24"/>
+    <text class="layer-num" x="94" y="636">第 4 层</text>
+    <text class="layer-title" x="94" y="664">证据与质量判断</text>
+    <text class="layer-note" x="94" y="688">完成必须由证据证明</text>
+
+    <g transform="translate(322 629)">
+      <rect width="270" height="96" rx="2" fill="#ffffff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+      <text class="tech" x="18" y="23">EVIDENCE BUNDLE</text>
+      <text class="node-title" x="18" y="47">断言 · 截图 · 录屏 · 轨迹</text>
+      <text class="node-note" x="18" y="68">结果、现场与运行上下文关联</text>
+    </g>
+    <path class="primary" d="M592 677H610"/>
+    <g transform="translate(622 629)">
+      <rect width="270" height="96" rx="2" fill="#dcecff" stroke="#1d5fc4" stroke-opacity="0.68"/>
+      <text class="tech mono" x="18" y="23">QUALITY DECISION</text>
+      <text class="node-title" x="18" y="47">通过 · 复核 · 阻断</text>
+      <text class="node-note" x="18" y="68">置信度、风险与人工复核路径</text>
+    </g>
+    <path class="primary" d="M892 677H910"/>
+    <g transform="translate(922 629)">
+      <rect width="286" height="96" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.28"/>
+      <text class="tech mono" x="18" y="23">TERMINAL STATE</text>
+      <text class="node-title" x="18" y="47">completed · failed · blocked</text>
+      <text class="node-note" x="18" y="68">失败保留现场 · 阻断保留前置条件</text>
+    </g>
+
+    <!-- 第 5 层：交付、回读与恢复 -->
+    <rect x="72" y="764" width="1168" height="186" fill="#ffffff" stroke="#17243a" stroke-opacity="0.18"/>
+    <path d="M300 764V950" stroke="#17243a" stroke-opacity="0.18"/>
+    <text class="layer-num" x="94" y="794">第 5 层</text>
+    <text class="layer-title" x="94" y="822">交付、回读与恢复</text>
+    <text class="layer-note" x="94" y="846">写入成功不等于任务完成</text>
+
+    <g transform="translate(322 787)">
+      <rect width="246" height="88" rx="2" fill="#ffffff" stroke="#17243a" stroke-opacity="0.28"/>
+      <text class="tech mono" x="18" y="23">feishu-cli writeback</text>
+      <text class="node-title" x="18" y="47">文档 · 用例 · 字段 · 缺陷</text>
+      <text class="node-note" x="18" y="68">按交付物分别记录结果</text>
+    </g>
+    <path class="primary" d="M568 831H586"/>
+    <g transform="translate(598 787)">
+      <rect width="280" height="88" rx="2" fill="#dcecff" stroke="#1d5fc4" stroke-opacity="0.68"/>
+      <text class="tech mono" x="18" y="23">PERSISTED VERIFICATION</text>
+      <text class="node-title" x="18" y="47">写后回读验证</text>
+      <text class="node-note" x="18" y="68">字段 · 关系 · 权限 · 内容重新读取</text>
+    </g>
+    <path class="primary" d="M878 831H896"/>
+    <g transform="translate(908 787)">
+      <rect width="300" height="88" rx="2" fill="#e8f1ff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+      <text class="tech mono" x="18" y="23">COMPENSATE / RESUME</text>
+      <text class="node-title" x="18" y="47">局部补偿与断点恢复</text>
+      <text class="node-note" x="18" y="68">不重复已完成副作用 · 只修复缺失步骤</text>
+    </g>
+
+    <g transform="translate(322 890)">
+      <rect width="886" height="38" rx="2" fill="#dcecff" stroke="#1d5fc4" stroke-opacity="0.58"/>
+      <text class="mono" x="443" y="24" text-anchor="middle" fill="#17243a" font-size="12">AGENT OUTCOME · 真实上下文 · 受控行动 · 状态可恢复 · 完成有证据 · 交付可追溯</text>
+    </g>
+
+    <!-- 右侧：Agent 核心价值 -->
+    <rect x="1262" y="150" width="266" height="800" fill="#e3eefb" stroke="#1d5fc4" stroke-opacity="0.48"/>
+    <text class="rail-title" x="1290" y="188">AGENT 核心价值</text>
+    <text class="layer-title" x="1290" y="218">可靠行动主链</text>
+    <path d="M1302 248V780" stroke="#1d5fc4" stroke-opacity="0.5" stroke-width="2"/>
+
+    <circle cx="1302" cy="282" r="7" fill="#1d5fc4"/>
+    <text class="rail-item" x="1326" y="278">真实业务上下文</text>
+    <text class="rail-note" x="1326" y="298">不是脱离项目语义的通用提示词</text>
+
+    <circle cx="1302" cy="380" r="7" fill="#356da8"/>
+    <text class="rail-item" x="1326" y="376">计划契约</text>
+    <text class="rail-note" x="1326" y="396">先定义路径、依赖与成功标准</text>
+
+    <circle cx="1302" cy="478" r="7" fill="#1d5fc4"/>
+    <text class="rail-item" x="1326" y="474">工具与资源边界</text>
+    <text class="rail-note" x="1326" y="494">Agent 不绕过租约、权限与所有权</text>
+
+    <circle cx="1302" cy="576" r="7" fill="#356da8"/>
+    <text class="rail-item" x="1326" y="572">状态与失败恢复</text>
+    <text class="rail-note" x="1326" y="592">阻断、失败和完成分别处理</text>
+
+    <circle cx="1302" cy="674" r="7" fill="#1d5fc4"/>
+    <text class="rail-item" x="1326" y="670">证据化完成</text>
+    <text class="rail-note" x="1326" y="690">不以模型自述替代业务验收</text>
+
+    <circle cx="1302" cy="772" r="7" fill="#356da8"/>
+    <text class="rail-item" x="1326" y="768">交付可追溯</text>
+    <text class="rail-note" x="1326" y="788">写回、回读、补偿均保留状态</text>
+
+    <g transform="translate(1288 824)">
+      <rect width="214" height="94" rx="2" fill="#ffffff" fill-opacity="0.76" stroke="#6f839b" stroke-opacity="0.5" stroke-dasharray="5 4"/>
+      <text class="tech" x="16" y="23">EFFICIENCY · 同源收益</text>
+      <text class="rail-item" x="16" y="48">少搬运 · 少等待</text>
+      <text class="rail-note" x="16" y="68">统一入口 · 流程复用</text>
+      <text class="rail-note" x="16" y="84">局部补偿 · 自动交付</text>
+    </g>
+
+    <path d="M72 978H1528" stroke="#17243a" stroke-opacity="0.32"/>
+    <path class="primary" d="M72 1001H118"/>
+    <text class="rail-note" x="130" y="1005">Agent 主价值链</text>
+    <path class="passive" d="M246 1001H292"/>
+    <text class="rail-note" x="304" y="1005">同源效能收益</text>
+    <text class="rail-note" x="72" y="1030">公开架构图 · 凭证、内部地址、业务数据与规则正文已脱敏</text>
+    <text class="rail-note" x="1528" y="1030" text-anchor="end">张晨 / Agent Harness</text>
+  </g>
+</svg>
